@@ -1,0 +1,83 @@
+body {
+    background-image: url(nen.jpg);
+    background-size: cover;
+    background-position: cover;
+    min-height: 100vh;
+    font-family: Arial;
+}
+.thanhcongcu {
+    background: white;
+    color: brown;
+    display:flex;
+    padding: 10px;
+    border-radius: 15px;
+    a {
+        color: red;
+        margin: 15px auto;
+        font-size: 20px;
+    }
+    img {
+        height: 50px;
+        width: 50px;
+    }
+}
+.chinh {
+    background: white;
+    border-radius: 15px;
+    margin: 200px auto;
+    padding: 5px;
+    h1 {
+        color: red;
+        text-align: center;
+        padding: 15px;
+    }
+    p {
+        text-align: center;
+        font-size: 25px;
+    }
+    a {
+        font-size: 20px;
+        color: red;
+    }
+    button {
+        background: red;
+        border: none;
+        border-radius: 15px;
+        color: white;
+        font-size: 25px;
+        display: block;
+        margin: 20px auto;
+        padding: 5px 5px;
+    }
+    input {
+        background: none;
+        text-align: center;
+        font-size: 25px;
+        display: block;
+        margin: 5px auto;
+        border: none;
+        border-radius: 15px;
+    }
+    .hainut {
+        display: flex;
+    }
+}
+.vaochinh {
+    background: white;
+    border-radius: 15px;
+    margin: 200px auto;
+    padding: 15px;
+    button {
+        background: red;
+        border: none;
+        border-radius: 15px;
+        font-size: 20px;
+        margin: 15px auto;
+        padding: 10px;
+    }
+    p {
+        color: red;
+        font-size: 30px;
+        text-align: center;
+    }
+}
